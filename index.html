@@ -16,9 +16,10 @@
 <meta property="og:image:height" content="640">
 <meta property="og:image:alt" content="Penuel Provisions logo with the tagline Strategic Operations. Trusted Partnerships.">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="/images/icon.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
@@ -106,8 +107,9 @@
       <p>Tell us a little about your organization and what you need help with. We will reply to set up a time to talk.</p>
       <p class="linkedin-line">Prefer LinkedIn? <a href="https://www.linkedin.com/company/penuel-provisions/" target="_blank" rel="noopener noreferrer">Connect with us there</a>.</p>
     </div>
-    <form name="contact" method="POST" data-netlify="true" action="#contact" id="contact-form">
-      <input type="hidden" name="form-name" value="contact">
+    <form method="POST" action="https://formspree.io/f/mgayvqzn" id="contact-form">
+      <input type="hidden" name="_subject" value="New discovery meeting request - Penuel Provisions">
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
       <label>Name<input name="name" required autocomplete="name"></label>
       <label>Email<input type="email" name="email" required autocomplete="email"></label>
       <label>Organization<input name="organization" autocomplete="organization"></label>

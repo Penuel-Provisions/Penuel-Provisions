@@ -13,7 +13,7 @@ f.addEventListener('submit',async e=>{
     if(!r.ok)throw 0;
     f.reset();s.textContent='Thank you. We received your request and will reply soon.';
   }catch{
-    s.textContent='Sorry, something went wrong. Please try again, or message us on LinkedIn using the link in the footer.';
+    s.textContent='Sorry, something went wrong. Please try again, or call (682) 593-1444.';
   }
   b.disabled=false;
 });

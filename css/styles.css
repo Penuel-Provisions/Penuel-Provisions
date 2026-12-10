@@ -217,3 +217,37 @@ footer p{margin:0}
   .hero-grid .pillars li{font-size:1.1rem}
   .hero-grid .pillars summary{font-size:.8rem;letter-spacing:.04em}
 }
+
+/* ===== Flow: waves, scroll reveals, progress line (desktop) ===== */
+.wave,.progress{display:none}
+@media(min-width:1000px){
+  .section{position:relative}
+  .section[id]{padding-top:9rem}
+  .wave{display:block;position:absolute;top:-1px;left:0;right:0;height:96px;overflow:hidden;pointer-events:none;z-index:0}
+  .wave svg{position:absolute;top:0;left:0;width:200%;height:100%}
+  .wave .fill{fill:var(--prev)}
+  .wave .line{fill:none;stroke:var(--red);stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linecap:round}
+  .wave .w1{animation:drift 26s linear infinite}
+  .wave .w2{opacity:.16;transform:translateX(-25%) scaleY(1.25);transform-origin:top;animation:driftback 38s linear infinite}
+  .wave .w2 path{fill:var(--red)}
+  @keyframes drift{to{transform:translateX(-50%)}}
+  @keyframes driftback{from{transform:translateX(-50%) scaleY(1.25)}to{transform:translateX(0) scaleY(1.25)}}
+  .section .wrap{position:relative;z-index:1}
+
+  .progress{display:block;position:fixed;top:0;left:0;right:0;height:3px;z-index:20;background:var(--red);transform:scaleX(0);transform-origin:left;pointer-events:none}
+
+  .js .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+  .js .reveal.rl{transform:translateX(-56px)}
+  .js .reveal.rr{transform:translateX(56px)}
+  .js .reveal.in{opacity:1;transform:none}
+  .feature,.mission{transition:transform .35s ease,box-shadow .35s ease}
+  .feature:hover,.mission:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.14)}
+  .acc details{transition:background .25s ease}
+  .acc summary{transition:padding .25s ease}
+  .acc summary:hover{padding-left:.6rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .wave svg{animation:none!important}
+  .js .reveal{opacity:1!important;transform:none!important;transition:none!important}
+  .progress{display:none}
+}

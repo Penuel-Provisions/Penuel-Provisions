@@ -37,8 +37,37 @@ f.addEventListener('submit',async e=>{
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
     els.forEach(function(e){io.observe(e)});
   }
-  var bar=document.querySelector('.progress'),tick=false;
-  function upd(){tick=false;var h=document.documentElement.scrollHeight-window.innerHeight;if(bar&&h>0)bar.style.transform='scaleX('+Math.min(1,window.scrollY/h)+')'}
-  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
+  var bar=document.querySelector('.progress'),santa=document.querySelector('.santa'),snow=document.querySelector('.snow'),tick=false,lastMove=0,head=0,W=260,desk=window.matchMedia('(min-width:1000px)'),calm=window.matchMedia('(prefers-reduced-motion:reduce)');
+  function upd(){
+    tick=false;var h=document.documentElement.scrollHeight-window.innerHeight,p=h>0?Math.min(1,window.scrollY/h):0;
+    W=santa?santa.offsetWidth||260:260;var vw=window.innerWidth;
+    head=W+p*(vw-W);
+    if(bar)bar.style.width=head+'px';
+    if(santa)santa.style.transform='translateX('+(head-W)+'px)';
+  }
+  window.addEventListener('scroll',function(){lastMove=Date.now();if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
+  window.addEventListener('resize',upd);
   upd();
+  // Snow sprinkling from the sleigh
+  var n=0,beat=0;
+  function flake(){
+    if(!snow||n>70)return;
+    var f=document.createElement('div'),s=3+Math.random()*4,H=santa.offsetHeight||78,
+        x=head-W+W*(0.2+Math.random()*0.2),y0=3+H*0.5,rise=6+Math.random()*12,
+        dx1=-(8+Math.random()*14),dx2=-(30+Math.random()*60),dur=1500+Math.random()*1300;
+    f.className='flake';f.style.cssText='width:'+s+'px;height:'+s+'px;left:'+x+'px;bottom:'+y0+'px';
+    snow.appendChild(f);n++;
+    var a=f.animate([
+      {transform:'translate(0,0)',opacity:0},
+      {transform:'translate('+dx1+'px,'+(-rise)+'px)',opacity:1,offset:.2},
+      {transform:'translate('+dx2+'px,'+(y0-3)+'px)',opacity:1,offset:.85},
+      {transform:'translate('+(dx2-6)+'px,'+(y0-3)+'px)',opacity:0}
+    ],{duration:dur,easing:'ease-in'});
+    a.onfinish=function(){f.remove();n--};
+  }
+  setInterval(function(){
+    if(!desk.matches||calm.matches||document.hidden||!santa)return;
+    beat++;var moving=Date.now()-lastMove<700;
+    if(moving){flake();flake()}else if(beat%3===0){flake()}
+  },90);
 })();

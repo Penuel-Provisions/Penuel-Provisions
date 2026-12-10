@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=4">
+<link rel="stylesheet" href="css/styles.css?v=5">
 </head>
 <body>
 <header class="site-header">
@@ -40,6 +40,7 @@
   </div>
 </header>
 
+<div class="progress" aria-hidden="true"></div>
 <main id="top">
 <section class="hero">
   <div class="wrap hero-grid">
@@ -67,6 +68,10 @@
 </section>
 
 <section id="services" class="section">
+  <div class="wave" style="--prev:#111111" aria-hidden="true">
+    <svg class="w2" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60 V0 H0 Z"/></svg>
+    <svg class="w1" viewBox="0 0 2880 100" preserveAspectRatio="none"><path class="fill" d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60 V0 H0 Z"/><path class="line" d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60"/></svg>
+  </div>
   <div class="wrap">
     <h2>What we do</h2>
     <div class="feature">
@@ -87,6 +92,10 @@
 </section>
 
 <section id="vendors" class="section dark vendors">
+  <div class="wave" style="--prev:#F7F7F5" aria-hidden="true">
+    <svg class="w2" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60 V0 H0 Z"/></svg>
+    <svg class="w1" viewBox="0 0 2880 100" preserveAspectRatio="none"><path class="fill" d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60 V0 H0 Z"/><path class="line" d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60"/></svg>
+  </div>
   <div class="wrap two">
     <div>
       <h2>Vendor partners we connect you with</h2>
@@ -119,6 +128,10 @@
 </section>
 
 <section id="approach" class="section">
+  <div class="wave" style="--prev:#1A1A1A" aria-hidden="true">
+    <svg class="w2" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60 V0 H0 Z"/></svg>
+    <svg class="w1" viewBox="0 0 2880 100" preserveAspectRatio="none"><path class="fill" d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60 V0 H0 Z"/><path class="line" d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60"/></svg>
+  </div>
   <div class="wrap">
     <div class="two">
       <div>
@@ -140,6 +153,10 @@
 </section>
 
 <section id="pricing" class="section">
+  <div class="wave" style="--prev:#FFFFFF" aria-hidden="true">
+    <svg class="w2" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60 V0 H0 Z"/></svg>
+    <svg class="w1" viewBox="0 0 2880 100" preserveAspectRatio="none"><path class="fill" d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60 V0 H0 Z"/><path class="line" d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60"/></svg>
+  </div>
   <div class="wrap two">
     <div>
       <h2>Simple, transparent pricing</h2>
@@ -147,14 +164,17 @@
     </div>
     <div class="acc price-acc">
         <details open><summary><span class="at">Discovery call</span><span class="pa">Free<small>30 minutes</small></span></summary><p>Talk through your needs and see if we're a good fit.</p></details>
-        <details><summary><span class="at">Operational assessment</span><span class="pa">$50<small>1 hour, in person or virtual</small></span></summary><p>A focused review of your operations with clear next steps.</p></details>
+        <details><summary><span class="at">Operational assessment</span><span class="pa">$100<small>1 hour, in person or virtual</small></span></summary><p>A focused review of your operations with clear next steps.</p></details>
         <details><summary><span class="at">Vendor services</span><span class="pa">Quoted<small>Based on vendor quotes</small></span></summary><p>Pricing depends on the provider and scope of work you need.</p></details>
-        <details class="featured"><summary><span class="at">Retained services</span><span class="pa">$2,500–$10,000<small>per month</small></span></summary><p>Ongoing project management and operations support, scaled to your needs.</p></details>
     </div>
   </div>
 </section>
 
 <section id="contact" class="section dark">
+  <div class="wave" style="--prev:#F7F7F5" aria-hidden="true">
+    <svg class="w2" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60 V0 H0 Z"/></svg>
+    <svg class="w1" viewBox="0 0 2880 100" preserveAspectRatio="none"><path class="fill" d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60 V0 H0 Z"/><path class="line" d="M0,60 C240,110 480,10 720,50 C960,90 1200,10 1440,60 C1680,110 1920,10 2160,50 C2400,90 2640,10 2880,60"/></svg>
+  </div>
   <div class="wrap two">
     <div>
       <h2>Let's talk about your operations</h2>
@@ -192,6 +212,6 @@
     </ul>
   </div>
 </footer>
-<script src="js/main.js?v=3"></script>
+<script src="js/main.js?v=4"></script>
 </body>
 </html>

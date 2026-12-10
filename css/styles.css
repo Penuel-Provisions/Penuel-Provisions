@@ -251,3 +251,17 @@ footer p{margin:0}
   .js .reveal{opacity:1!important;transform:none!important;transition:none!important}
   .progress{display:none}
 }
+
+/* ===== Santa rides the progress line (desktop) ===== */
+.santa,.snow{display:none}
+@media(min-width:1000px){
+  .progress{top:auto;bottom:0;right:auto;width:260px;transform:none;z-index:20;box-shadow:0 0 8px rgba(237,28,36,.55)}
+  .santa{display:block;position:fixed;left:0;bottom:3px;width:260px;z-index:21;pointer-events:none;will-change:transform}
+  .santa-svg{display:block;width:100%;height:auto;overflow:visible}
+  .snow{display:block;position:fixed;inset:0;z-index:19;pointer-events:none;overflow:hidden}
+  .flake{position:absolute;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(110,150,200,.55),0 0 5px rgba(255,255,255,.95);will-change:transform,opacity}
+  .bob{animation:bob .5s ease-in-out infinite alternate}
+  .bob.b2{animation-delay:-.25s}
+  @keyframes bob{from{transform:translateY(0) rotate(-1.5deg)}to{transform:translateY(-3px) rotate(1.5deg)}}
+}
+@media(prefers-reduced-motion:reduce){.santa,.snow{display:none!important}}

@@ -185,3 +185,35 @@ footer p{margin:0}
 
 /* Hero dropdowns: same stacked layout on desktop and mobile */
 .pillars{grid-template-columns:1fr;gap:1.5rem;max-width:560px}
+
+/* ===== Desktop layout (1000px and up) ===== */
+@media(min-width:1000px){
+  .wrap{max-width:1200px;padding:0 2rem}
+  .section{padding:6rem 0}
+
+  /* Hero: message on the left, dropdown panel on the right */
+  .hero{padding:6.5rem 0 6rem}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);grid-template-areas:"main pills" "cta pills";column-gap:4rem;align-items:center}
+  .hero-main{grid-area:main}
+  .hero-grid .cta-row{grid-area:cta;align-self:start}
+  .hero-grid .pillars{grid-area:pills;max-width:none;margin:0;gap:0;grid-template-columns:1fr;background:rgba(255,255,255,.05);border:1px solid #333;border-top:3px solid var(--red);padding:.75rem 2rem 1rem}
+  .hero-grid .pillars details{border-top:0}
+  .hero-grid .pillars details + details{border-top:1px solid #333}
+  .hero-grid .pillars summary{padding:1.25rem 0;font-size:.9rem}
+  .hero-grid .pillars li{font-size:1.3rem;line-height:1.75}
+  .hero h1{font-size:2.5rem;max-width:none}
+  .hero .lead{max-width:44ch;margin-bottom:0}
+  .hero-grid .cta-row{margin-top:2.2rem}
+
+  /* What we do: intro + core service left, dropdowns right */
+  #services .wrap{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto 1fr;column-gap:4rem;align-items:start}
+  #services h2{grid-column:1}
+  #services .feature{grid-column:1;grid-template-columns:1fr;margin-top:1rem}
+  #services .acc{grid-column:2;grid-row:1 / span 3;margin-top:0}
+  #services .feature + .acc{margin-top:0}
+}
+@media(min-width:1000px) and (max-width:1199px){
+  .hero-grid .pillars{padding:.5rem 1.5rem 1rem}
+  .hero-grid .pillars li{font-size:1.1rem}
+  .hero-grid .pillars summary{font-size:.8rem;letter-spacing:.04em}
+}

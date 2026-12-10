@@ -25,10 +25,8 @@ nav a:hover{color:var(--red)}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 0 80%,rgba(237,28,36,.7) 80% 80.15%,transparent 80.15% 84%,rgba(237,28,36,.4) 84% 84.1%,transparent 84.1%)}
 .hero::after{content:"";position:absolute;right:-60px;top:0;width:55%;height:100%;background:linear-gradient(115deg,transparent 0 30%,var(--char) 30% 62%,transparent 62%)}
 .hero .wrap{position:relative;z-index:1}
-.lead{max-width:56ch;font-size:1.2rem;color:var(--gray);margin:1.2rem 0 2rem}
+.lead{max-width:46ch;font-size:1.2rem;color:var(--gray);margin:1.2rem 0 2.2rem}
 .tag{margin:2.2rem 0 0;font:600 1rem 'Montserrat',sans-serif;color:#fff;letter-spacing:.01em}
-.intro{padding:3rem 0;border-bottom:1px solid var(--gray);font-size:1.15rem}
-.intro p{margin:0}
 .section{padding:5rem 0}
 .dark{background:var(--char);color:#fff}
 .grid{list-style:none;margin:2rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.5rem}
@@ -38,9 +36,9 @@ nav a:hover{color:var(--red)}
 .section.serve-sec{padding:3.25rem 0}
 .serve-wrap{align-items:center;gap:2.5rem}
 .serve-wrap h2{margin-bottom:.4em}
-.serve-wrap p{margin:0;color:var(--gray);max-width:34ch}
+.serve-wrap p{margin:0;color:#444;max-width:34ch}
 .serve{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
-.serve li{display:flex;align-items:center;gap:.9rem;background:#262626;border:1px solid #3a3a3a;padding:1rem 1.1rem;font:700 .95rem/1.3 'Montserrat',sans-serif;clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%)}
+.serve li{display:flex;align-items:center;gap:.9rem;background:var(--white);border:1px solid var(--gray);padding:1rem 1.1rem;font:700 .95rem/1.3 'Montserrat',sans-serif;clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%)}
 .serve svg{width:30px;height:30px;flex:none;stroke:var(--red);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
 form{display:grid;gap:1rem}
@@ -108,3 +106,7 @@ footer p{margin:0}
 .vendors .vlist summary::after{border-color:#555}
 .vendors .vlist details[open] summary::after{border-color:var(--red)}
 .vendors .vt em{color:#bdbdbd}
+
+
+.section.serve-sec{background:#fff}
+#services{border-top:1px solid var(--gray)}

@@ -4,8 +4,8 @@ btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAt
 nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded',false)}});
 document.getElementById('yr').textContent=new Date().getFullYear();
 // Contact form: sends through Formspree and shows a message on the page.
-const f=document.getElementById('contact-form'),s=f.querySelector('.status');
-f.addEventListener('submit',async e=>{
+const f=document.getElementById('contact-form'),s=f&&f.querySelector('.status');
+if(f)f.addEventListener('submit',async e=>{
   e.preventDefault();
   const b=f.querySelector('button[type=submit]');
   b.disabled=true;s.textContent='Sending...';
@@ -66,8 +66,17 @@ f.addEventListener('submit',async e=>{
     a.onfinish=function(){f.remove();n--};
   }
   setInterval(function(){
-    if(!desk.matches||calm.matches||document.hidden||!santa)return;
+    if(!desk.matches||calm.matches||document.hidden||!santa||document.documentElement.classList.contains('calm'))return;
     beat++;var moving=Date.now()-lastMove<700;
     if(moving){flake();flake()}else if(beat%3===0){flake()}
   },90);
+})();
+
+// Pause motion control
+(function(){
+  var btn=document.querySelector('.motion-toggle'),root=document.documentElement;
+  function set(on){root.classList.toggle('calm',on);if(btn){btn.setAttribute('aria-pressed',on?'true':'false');btn.textContent=on?'Play motion':'Pause motion'}}
+  var saved=false;try{saved=localStorage.getItem('calm')==='1'}catch(e){}
+  set(saved);
+  if(btn)btn.addEventListener('click',function(){var on=!root.classList.contains('calm');set(on);try{localStorage.setItem('calm',on?'1':'0')}catch(e){}});
 })();

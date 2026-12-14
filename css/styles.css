@@ -349,3 +349,16 @@ html.calm .tx-btn{transition:none}
   .foot.foot2{display:flex;flex-direction:column;align-items:flex-start;gap:.5rem}
   .foot2 .f-copy{order:1}.foot2 .f-phone{order:2}.foot2 .social{order:3;margin:.2rem 0}.foot2 .f-loc{order:4}.foot2 .foot-legal{order:5;margin-top:.3rem!important;text-align:left}
 }
+
+/* footer grid (v19): badge above phone, no location text */
+.foot2 .f-copy{grid-row:1}
+.foot2 .f-badge{grid-column:1;grid-row:2;margin:.1rem 0!important;line-height:0}
+.foot2 .f-phone{grid-row:3}
+.foot2 .social{grid-row:1/3}
+.foot2 .foot-legal{grid-row:3}
+.foot2 .f-badge .tx-mark{width:40px;height:40px}
+@media(max-width:700px){.foot2 .f-badge{order:2}.foot2 .f-phone{order:3}.foot2 .social{order:4}.foot2 .foot-legal{order:5}}
+/* v20: phone above badge */
+.foot2 .f-phone{grid-row:2}
+.foot2 .f-badge{grid-row:3}
+@media(max-width:700px){.foot2 .f-phone{order:2}.foot2 .f-badge{order:3}}

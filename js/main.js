@@ -80,3 +80,30 @@ if(f)f.addEventListener('submit',async e=>{
   set(saved);
   if(btn)btn.addEventListener('click',function(){var on=!root.classList.contains('calm');set(on);try{localStorage.setItem('calm',on?'1':'0')}catch(e){}});
 })();
+
+/* Texas badge easter egg: bluebonnets bloom and a "Howdy" bubble pops up */
+(function(){
+  var b=document.querySelector('.tx-btn');if(!b)return;
+  var foot=document.querySelector('footer');var busy=false;
+  var say=document.createElement('span');say.className='howdy';say.setAttribute('aria-hidden','true');say.textContent="Howdy, y'all!";
+  b.parentNode.appendChild(say);
+  var live=document.createElement('span');live.className='howdy-live';live.setAttribute('role','status');b.parentNode.appendChild(live);
+  function still(){return (window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)||document.documentElement.classList.contains('calm');}
+  var flower='<svg viewBox="0 0 20 60" aria-hidden="true"><path d="M10 60C10 45 11 30 10 14" fill="none" stroke="#3E8E41" stroke-width="2"/><path d="M10 50C5 46 3 42 2 38C7 40 9 44 10 50Z" fill="#3E8E41"/><path d="M10 44C15 41 17 37 18 33C13 35 11 39 10 44Z" fill="#3E8E41"/><circle cx="10" cy="22" r="3.6" fill="#3F5FBF"/><circle cx="6.6" cy="18" r="3.4" fill="#5B7FD6"/><circle cx="13.4" cy="18" r="3.4" fill="#5B7FD6"/><circle cx="10" cy="14" r="3.2" fill="#3F5FBF"/><circle cx="7" cy="10" r="3" fill="#5B7FD6"/><circle cx="13" cy="10" r="3" fill="#5B7FD6"/><circle cx="10" cy="6.5" r="2.7" fill="#fff"/><circle cx="10" cy="3" r="2" fill="#fff"/></svg>';
+  function bloom(){
+    var w=foot.clientWidth,n=Math.max(10,Math.min(30,Math.floor(w/45)));
+    var bb=document.createElement('div');bb.className='bb';bb.setAttribute('aria-hidden','true');
+    for(var i=0;i<n;i++){
+      var f=document.createElement('i');var h=34+Math.random()*30;
+      f.style.left=(i/n*100+Math.random()*(100/n))+'%';f.style.height=h+'px';f.style.width=(h/3)+'px';
+      f.style.animationDelay=(Math.random()*0.9)+'s,'+(1+Math.random())+'s';f.innerHTML=flower;bb.appendChild(f);
+    }
+    foot.appendChild(bb);setTimeout(function(){if(bb.parentNode)bb.parentNode.removeChild(bb);},5200);
+  }
+  b.addEventListener('click',function(){
+    if(busy)return;busy=true;live.textContent='';
+    setTimeout(function(){live.textContent="Howdy, y'all!";},60);
+    say.classList.add('on');if(!still())bloom();
+    setTimeout(function(){say.classList.remove('on');busy=false;},3800);
+  });
+})();

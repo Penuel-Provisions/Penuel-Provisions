@@ -307,4 +307,18 @@ html.calm.js .reveal{opacity:1!important;transform:none!important;transition:non
 
 .foot-loc{margin:.35rem 0 0!important;font-size:.85rem;color:#d0d0d0}
 .loc-line{margin:.25rem 0 0}
-.foot-loc{display:flex;align-items:center;gap:.6rem}.tx-mark{width:56px;height:56px;flex:none}
+
+
+.foot-main{display:flex;align-items:center;gap:1.1rem}.tx-mark{width:64px;height:64px;flex:none}.foot-text p{margin:0}.foot-text .foot-legal{margin-top:.4rem!important}.foot-text .foot-legal a[href^=tel]{font-weight:600;text-decoration:none}.foot-text .foot-loc{margin-top:.2rem!important}
+.foot-legal a{white-space:nowrap}@media(max-width:560px){.tx-mark{width:52px;height:52px}.foot-main{gap:.8rem}}
+.foot{flex-direction:column;align-items:flex-start;gap:.9rem}.foot>.tx-mark{width:64px;height:64px}.foot-main{display:block}
+
+.foot.foot2{flex-direction:column;align-items:stretch;gap:.8rem;border-top:1px solid #333;padding-top:1.1rem}
+.foot2 .f-row{display:flex;justify-content:space-between;align-items:center;gap:.6rem 1.5rem;flex-wrap:wrap}
+.foot2 p{margin:0!important}
+.foot2 .f-right{display:flex;align-items:center;gap:1rem}
+.foot2 .f-phone a{color:#fff;text-decoration:none;font-weight:600}
+.foot2 .foot-legal{font-size:.85rem}
+.foot2 .f-loc{display:flex;align-items:center;gap:.7rem;font-size:.85rem;color:#d0d0d0}
+.foot2 .tx-mark{width:46px;height:46px;flex:none}
+@media(max-width:560px){.foot2 .f-row{flex-direction:column;align-items:flex-start}.foot2 .f-loc{flex-direction:row-reverse;justify-content:flex-end}}

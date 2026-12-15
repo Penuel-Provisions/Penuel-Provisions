@@ -362,3 +362,17 @@ html.calm .tx-btn{transition:none}
 .foot2 .f-phone{grid-row:2}
 .foot2 .f-badge{grid-row:3}
 @media(max-width:700px){.foot2 .f-phone{order:2}.foot2 .f-badge{order:3}}
+
+/* v21: review fixes */
+@media(max-width:999px){.hero-grid{display:flex;flex-direction:column}.hero-grid .cta-row{order:2;margin-bottom:2rem}.hero-grid .pillars{order:3}}
+.foot-legal a,.foot2 .f-phone a{display:inline-block;padding:.55rem 0}
+.menu-btn{min-height:44px;min-width:64px}
+#consent{width:24px;height:24px}
+.feature,.mission{grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+textarea::placeholder,input::placeholder{color:#a8a8a8;opacity:1}
+.founder{display:flex;gap:1.5rem;align-items:center;margin:3rem 0 1.5rem;padding:1.5rem;border:1px solid #e3e3e3;border-left:4px solid var(--red);background:#fff}
+.founder img{flex:none;width:112px;height:112px;border-radius:50%;object-fit:cover}
+.founder h3{margin:.2rem 0 .4rem}.founder p{margin:0}
+.founder .label{color:#b3121a;font:700 .75rem 'Montserrat',sans-serif;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:560px){.founder{flex-direction:column;align-items:flex-start}}
+.incl{margin:.4rem 0 0;padding-left:1.2rem}.incl li{margin:.2rem 0}

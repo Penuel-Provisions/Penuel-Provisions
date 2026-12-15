@@ -12,7 +12,7 @@ if(f)f.addEventListener('submit',async e=>{
   try{
     const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}});
     if(!r.ok)throw 0;
-    f.reset();s.textContent='Thank you. We received your request and will reply soon.';
+    f.reset();s.textContent='Thank you. We received your request and will reply within one business day to set up your free call.';
   }catch{
     s.textContent='Sorry, something went wrong. Please try again, or call (682) 593-1444.';
   }

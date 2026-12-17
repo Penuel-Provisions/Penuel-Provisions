@@ -277,7 +277,6 @@ footer .red,.feature .label{color:#FF5A60}
 .foot-legal a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .fine{margin:1.25rem 0 0;font-size:.85rem;line-height:1.55;max-width:46ch}
 .vendors .fine{color:#d0d0d0}
-#pricing .fine{color:#555}
 .consent{margin:0;font-size:.82rem;line-height:1.5;color:var(--gray)}
 .consent a{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .legal{background:#fff;padding:4.5rem 0 5rem}
@@ -380,3 +379,14 @@ textarea::placeholder,input::placeholder{color:#a8a8a8;opacity:1}
 /* v22: FAQ */
 #faq{background:#fff}
 .faq-acc summary .at{font-size:1rem;line-height:1.4}
+
+/* v23: pricing on dark background */
+#pricing .intro{color:#d0d0d0}
+#pricing .fine{color:#bdbdbd}
+#pricing .acc,#pricing .acc details{border-color:#3a3a3a}
+#pricing .acc summary::after{background:transparent;border-color:#555}
+#pricing .acc summary:hover .at{color:#FF5A60}
+#pricing .acc details>p,#pricing .incl li{color:#d0d0d0}
+#pricing .price-acc .pa small{color:#bdbdbd}
+#pricing .incl{margin-bottom:1.3rem}
+#pricing .acc details[open] summary::after{background:var(--red);border-color:var(--red);color:#fff}

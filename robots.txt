@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://penuelprovisions.com/sitemap.xml

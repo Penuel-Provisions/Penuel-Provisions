@@ -255,20 +255,6 @@ footer p{margin:0}
   .progress{display:none}
 }
 
-/* ===== Santa rides the progress line (desktop) ===== */
-.santa,.snow{display:none}
-@media(min-width:1000px){
-  .progress{top:auto;bottom:0;right:auto;width:260px;transform:none;z-index:20;box-shadow:0 0 8px rgba(237,28,36,.55)}
-  .santa{display:block;position:fixed;left:0;bottom:3px;width:260px;z-index:21;pointer-events:none;will-change:transform}
-  .santa-svg{display:block;width:100%;height:auto;overflow:visible}
-  .snow{display:block;position:fixed;inset:0;z-index:19;pointer-events:none;overflow:hidden}
-  .flake{position:absolute;border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(110,150,200,.55),0 0 5px rgba(255,255,255,.95);will-change:transform,opacity}
-  .bob{animation:bob .5s ease-in-out infinite alternate}
-  .bob.b2{animation-delay:-.25s}
-  @keyframes bob{from{transform:translateY(0) rotate(-1.5deg)}to{transform:translateY(-3px) rotate(1.5deg)}}
-}
-@media(prefers-reduced-motion:reduce){.santa,.snow{display:none!important}}
-
 /* ===== Legal, accessibility and disclosures ===== */
 .skip{position:absolute;left:1rem;top:-4rem;z-index:100;background:#fff;color:#111;padding:.75rem 1.1rem;font-weight:700;border-radius:4px;text-decoration:none;transition:top .15s}
 .skip:focus{top:1rem}
@@ -293,9 +279,7 @@ footer .red,.feature .label{color:#FF5A60}
   .motion-toggle{display:block;position:fixed;left:16px;bottom:16px;z-index:30;background:#111;color:#fff;border:1px solid #666;border-radius:999px;padding:.5rem 1rem;font:600 .8rem 'Open Sans',sans-serif;cursor:pointer;opacity:.92}
   .motion-toggle:hover{background:#000;border-color:#fff}
 }
-html.calm .wave svg,html.calm .bob{animation:none!important}
-html.calm .santa,html.calm .snow{display:none!important}
-html.calm .progress{box-shadow:none}
+html.calm .wave svg{animation:none!important}
 html.calm.js .reveal{opacity:1!important;transform:none!important;transition:none!important}
 
 .hero .eyebrow span{color:#F53B42}

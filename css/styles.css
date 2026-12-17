@@ -376,3 +376,7 @@ textarea::placeholder,input::placeholder{color:#a8a8a8;opacity:1}
 .founder .label{color:#b3121a;font:700 .75rem 'Montserrat',sans-serif;letter-spacing:.08em;text-transform:uppercase}
 @media(max-width:560px){.founder{flex-direction:column;align-items:flex-start}}
 .incl{margin:.4rem 0 0;padding-left:1.2rem}.incl li{margin:.2rem 0}
+
+/* v22: FAQ */
+#faq{background:#fff}
+.faq-acc summary .at{font-size:1rem;line-height:1.4}
